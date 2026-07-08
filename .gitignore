@@ -1,0 +1,13 @@
+# Power BI temp/cache files
+*.pbix.lock
+~$*.pbix
+*.tmp
+
+# If you later convert to PBIP format, uncomment these:
+# .pbi/cache.abf
+# .pbi/localSettings.json
+# *.abf
+
+# OS files
+.DS_Store
+Thumbs.db
