@@ -8,6 +8,9 @@ This repository contains the Power BI report (`Institute_Dashboard_Rahul1.pbix`)
 ## 🛠 Requirements
 - [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free) to open and edit the `.pbix` file
 
+  ## 📸 Dashboard Preview
+![Institute Admission Dashboard](Institute%20Dashboard%2011.png)
+
 ## 🚀 How to use
 1. Clone this repository:
    ```bash
